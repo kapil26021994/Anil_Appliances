@@ -1,0 +1,6 @@
+{
+  "name": "ANIL APPLIANCES – Home Appliances Store, Indore",
+  "description": "Premium home appliances shopping catalogue for ANIL APPLIANCES, Indore. Authorized dealer for ACs, Refrigerators, Washing Machines, LED TVs, Air Coolers, and Kitchen Appliances.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

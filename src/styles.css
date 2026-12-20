@@ -1,0 +1,121 @@
+/* Global Theme & Typography System */
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
+  --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    overflow-x: clip;
+  }
+
+  html, body {
+    background-color: #F7F6F2;
+    color: #1C1917;
+    font-size: 15px;
+    line-height: 1.5;
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  @media (min-width: 640px) {
+    html, body {
+      font-size: 16px;
+    }
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #F7F6F2;
+    color: #1C1917;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Override external Material Icons unlayered 24px default so icons scale cleanly */
+.mat-icon.material-icons {
+  font-size: 1.125em;
+  width: 1em;
+  height: 1em;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+}
+
+.mat-icon.material-icons.text-\[8px\] { font-size: 8px; }
+.mat-icon.material-icons.text-\[9px\] { font-size: 9px; }
+.mat-icon.material-icons.text-\[10px\] { font-size: 10px; }
+.mat-icon.material-icons.text-\[11px\] { font-size: 11px; }
+.mat-icon.material-icons.text-xs { font-size: 0.75rem; }
+.mat-icon.material-icons.text-sm { font-size: 0.875rem; }
+.mat-icon.material-icons.text-base { font-size: 1rem; }
+.mat-icon.material-icons.text-lg { font-size: 1.125rem; }
+.mat-icon.material-icons.text-xl { font-size: 1.25rem; }
+.mat-icon.material-icons.text-2xl { font-size: 1.5rem; }
+.mat-icon.material-icons.text-3xl { font-size: 1.875rem; }
+.mat-icon.material-icons.text-4xl { font-size: 2.25rem; }
+.mat-icon.material-icons.text-5xl { font-size: 3rem; }
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+/* Subtle thin scrollbar for side filter lists */
+.filter-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+.filter-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.filter-scroll::-webkit-scrollbar-thumb {
+  background-color: #D6D3CD;
+  border-radius: 9999px;
+}
+.filter-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: #A8A29E;
+}
+.filter-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #D6D3CD transparent;
+}
+
+/* Seamless horizontal brand marquee animation */
+@keyframes brand-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-brand-marquee {
+  animation: brand-marquee 30s linear infinite;
+  will-change: transform;
+}
+
+.brand-marquee-wrapper:hover .animate-brand-marquee,
+.brand-marquee-wrapper:focus-within .animate-brand-marquee {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-brand-marquee {
+    animation: none;
+  }
+}

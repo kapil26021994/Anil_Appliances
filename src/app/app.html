@@ -1,0 +1,24 @@
+<div class="min-h-screen flex flex-col bg-[#F7F6F2] text-[#1C1917] antialiased font-sans overflow-x-clip">
+  <!-- Flipkart-inspired Blue Header -->
+  <app-header></app-header>
+
+  <!-- Horizontal Category Navigation Strip -->
+  <app-category-navigation></app-category-navigation>
+
+  <!-- Page Route Content -->
+  <main class="flex-1">
+    <router-outlet></router-outlet>
+  </main>
+
+  <!-- Professional Footer -->
+  <app-footer></app-footer>
+
+  <!-- Sticky Floating WhatsApp Action Button -->
+  <app-whatsapp-button variant="floating"></app-whatsapp-button>
+
+  <!-- Quote / Enquiry Basket Drawer -->
+  <app-enquiry-drawer></app-enquiry-drawer>
+
+  <!-- Toast Feedback Alerts -->
+  <app-toast></app-toast>
+</div>
