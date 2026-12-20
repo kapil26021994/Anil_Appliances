@@ -37,7 +37,7 @@ import { BUSINESS_CONFIG } from '../../core/config/business.config';
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-7 items-start">
             
             <!-- Left Column: Gallery & Primary CTAs -->
-            <div class="lg:col-span-5 xl:col-span-4 lg:sticky lg:top-[84px] space-y-3.5">
+            <div class="lg:col-span-5 xl:col-span-4 lg:sticky lg:top-[114px] space-y-3.5">
               
               <!-- Large Product Image Showcase -->
               <div class="relative w-full aspect-[4/3] sm:aspect-square bg-white rounded-lg border border-[#EFECE6] p-4 sm:p-6 flex items-center justify-center overflow-hidden">

@@ -21,7 +21,7 @@ import { Product } from '../../../core/models/product.model';
           (input)="onInputChange($event)"
           (focus)="isFocused.set(true)"
           placeholder="Search ACs, fridges, TVs, brands..."
-          class="w-full h-9 pl-3 pr-14 text-xs sm:text-sm bg-[#F7F6F2] text-[#1C1917] placeholder-[#78716C] border border-[#DDD8CE] rounded-lg focus:bg-white focus:border-[#1C1917] focus:outline-none transition-colors"
+          class="w-full h-8 sm:h-9 pl-3 pr-14 text-xs sm:text-sm bg-[#F7F6F2] text-[#1C1917] placeholder-[#78716C] border border-[#DDD8CE] rounded-lg focus:bg-white focus:border-[#1C1917] focus:outline-none transition-colors"
           aria-label="Search products"
         />
 

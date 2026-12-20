@@ -9,17 +9,20 @@ import { ProductService } from '../../../core/services/product.service';
   selector: 'app-category-navigation',
   imports: [MatIconModule],
   changeDetection: ChangeDetectionStrategy.OnPush,
+  host: {
+    class: 'contents'
+  },
   template: `
-    <nav class="bg-white border-b border-[#E6E2DA] relative z-20">
+    <nav class="bg-white border-b border-[#E6E2DA] sticky top-[83px] sm:top-[57px] z-30 shadow-[0_1px_2px_rgba(28,25,23,0.03)]">
       <div class="w-full max-w-[1600px] mx-auto px-3 sm:px-5 lg:px-8 2xl:px-10">
         <!-- Clean Single-Row Category Strip -->
-        <div class="flex items-center justify-between overflow-x-auto no-scrollbar gap-2.5 lg:gap-3 xl:gap-5 min-w-full">
+        <div class="flex items-center justify-between overflow-x-auto no-scrollbar gap-2.5 lg:gap-3 xl:gap-5 min-w-full h-9 sm:h-10">
 
           <!-- Home Tab (Selected by Default on Dashboard) -->
           <button
             type="button"
             (click)="goHome()"
-            class="flex items-center gap-1.5 py-2.5 px-1 text-xs font-medium whitespace-nowrap shrink-0 transition-colors border-b-2 cursor-pointer"
+            class="flex items-center gap-1.5 h-full px-1 text-xs font-medium whitespace-nowrap shrink-0 transition-colors border-b-2 cursor-pointer"
             [class.text-[#B91C1C]]="isHomeActive()"
             [class.font-semibold]="isHomeActive()"
             [class.border-[#B91C1C]]="isHomeActive()"
@@ -35,7 +38,7 @@ import { ProductService } from '../../../core/services/product.service';
           <button
             type="button"
             (click)="selectCategory('all')"
-            class="flex items-center gap-1.5 py-2.5 px-1 text-xs font-medium whitespace-nowrap shrink-0 transition-colors border-b-2 cursor-pointer"
+            class="flex items-center gap-1.5 h-full px-1 text-xs font-medium whitespace-nowrap shrink-0 transition-colors border-b-2 cursor-pointer"
             [class.text-[#B91C1C]]="isAllAppliancesActive()"
             [class.font-semibold]="isAllAppliancesActive()"
             [class.border-[#B91C1C]]="isAllAppliancesActive()"
@@ -51,7 +54,7 @@ import { ProductService } from '../../../core/services/product.service';
             <button
               type="button"
               (click)="selectCategory(cat.id)"
-              class="flex items-center gap-1.5 py-2.5 px-1 text-xs font-medium whitespace-nowrap shrink-0 transition-colors border-b-2 cursor-pointer"
+              class="flex items-center gap-1.5 h-full px-1 text-xs font-medium whitespace-nowrap shrink-0 transition-colors border-b-2 cursor-pointer"
               [class.text-[#B91C1C]]="isCategoryActive(cat.id)"
               [class.font-semibold]="isCategoryActive(cat.id)"
               [class.border-[#B91C1C]]="isCategoryActive(cat.id)"
@@ -68,7 +71,7 @@ import { ProductService } from '../../../core/services/product.service';
           <button
             type="button"
             (click)="selectOffers()"
-            class="flex items-center gap-1 py-2.5 pl-2 pr-0.5 text-xs font-semibold text-[#B91C1C] hover:text-[#991B1B] whitespace-nowrap shrink-0 border-b-2 transition-colors cursor-pointer"
+            class="flex items-center gap-1 h-full pl-2 pr-0.5 text-xs font-semibold text-[#B91C1C] hover:text-[#991B1B] whitespace-nowrap shrink-0 border-b-2 transition-colors cursor-pointer"
             [class.border-[#B91C1C]]="isOffersActive()"
             [class.border-transparent]="!isOffersActive()"
           >

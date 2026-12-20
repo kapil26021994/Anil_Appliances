@@ -10,6 +10,9 @@ import { BUSINESS_CONFIG } from '../../../core/config/business.config';
   selector: 'app-header',
   imports: [RouterLink, MatIconModule, SearchComponent, WhatsAppButtonComponent],
   changeDetection: ChangeDetectionStrategy.OnPush,
+  host: {
+    class: 'contents'
+  },
   template: `
     <!-- Slim Flagship Store Info Strip -->
     <aside class="bg-[#1C1917] text-[#D6D3CD] text-[11px] py-1 px-3 sm:px-5 lg:px-8 2xl:px-10">
@@ -36,9 +39,9 @@ import { BUSINESS_CONFIG } from '../../../core/config/business.config';
     </aside>
 
     <!-- Main Crisp Showroom Navigation Bar -->
-    <header class="bg-white text-[#1C1917] sticky top-0 z-30 border-b border-[#E6E2DA] shadow-[0_1px_2px_rgba(28,25,23,0.04)]">
-      <div class="w-full max-w-[1600px] mx-auto px-3 sm:px-5 lg:px-8 2xl:px-10 py-2 sm:py-2.5">
-        <div class="flex items-center justify-between gap-2 sm:gap-5">
+    <header class="bg-white text-[#1C1917] sticky top-0 z-40 border-b border-[#E6E2DA] shadow-[0_1px_2px_rgba(28,25,23,0.04)] h-[83px] sm:h-[57px]">
+      <div class="w-full max-w-[1600px] mx-auto px-3 sm:px-5 lg:px-8 2xl:px-10 py-1.5 sm:py-2.5">
+        <div class="flex items-center justify-between gap-2 sm:gap-5 h-8 sm:h-9">
 
           <!-- Zone 1: Heritage Brand Monogram & Wordmark -->
           <div class="flex items-center gap-2 shrink-0 min-w-0">
@@ -121,7 +124,7 @@ import { BUSINESS_CONFIG } from '../../../core/config/business.config';
         </div>
 
         <!-- Mobile Search Bar -->
-        <div class="block sm:hidden mt-2">
+        <div class="block sm:hidden mt-1.5">
           <app-search></app-search>
         </div>
       </div>

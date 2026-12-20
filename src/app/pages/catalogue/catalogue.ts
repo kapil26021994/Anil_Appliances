@@ -207,7 +207,7 @@ import { EnquiryService } from '../../core/services/enquiry.service';
       </section>
 
       <!-- Mobile Only: Flipkart-Style Single-Line Horizontal Filter & Sort Bar -->
-      <div class="lg:hidden -mx-3 sm:-mx-6 bg-white border-b border-[#E6E2DA] shadow-2xs sticky top-0 z-20">
+      <div class="lg:hidden -mx-3 sm:-mx-6 bg-white border-b border-[#E6E2DA] shadow-2xs sticky top-[120px] sm:top-[98px] z-20">
         <div class="px-3 sm:px-6 py-2 flex items-center gap-1.5 overflow-x-auto no-scrollbar">
 
           <!-- Filter Drawer Trigger -->
@@ -379,7 +379,7 @@ import { EnquiryService } from '../../core/services/enquiry.service';
       <!-- Main Layout: Fixed-Track Responsive Filter Sidebar + Fluid Product Grid -->
       <div class="grid grid-cols-1 lg:grid-cols-[265px_minmax(0,1fr)] xl:grid-cols-[285px_minmax(0,1fr)] 2xl:grid-cols-[300px_minmax(0,1fr)] gap-5 xl:gap-6 items-start">
 
-        <div class="hidden lg:block sticky top-[76px] max-h-[calc(100vh-5.5rem)] overflow-y-auto filter-scroll rounded-xl">
+        <div class="hidden lg:block sticky top-[114px] max-h-[calc(100vh-8rem)] overflow-y-auto filter-scroll rounded-xl">
           <app-product-filter></app-product-filter>
         </div>
 
